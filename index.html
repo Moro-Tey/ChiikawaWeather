@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Chiikawa Weather ☁️</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;700&family=M+PLUS+Rounded+1c:wght@700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="sakura"></div>
+
+  <!-- 🌸 NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-left">☁️ちいかわ天気</div>
+    <div class="nav-right">
+      <a href="#">Home</a>
+      <a href="#">Weather</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </div>
+  </nav>
+
+  <!-- 🌿 Top image -->
+  <div class="hero"></div>
+
+  <!-- 🌸 Content -->
+  <div class="app">
+    <div class="title">
+      <span class="dot">01</span>
+      <h1>CHIIKAWA WEATHER</h1>
+      <p class="jp">ちいかわ天気</p>
+    </div>
+
+    <div class="search">
+      <input type="text" id="cityInput" placeholder="Enter a city..." />
+      <button onclick="getWeather()">Search</button>
+    </div>
+
+    <div class="card">
+      <p class="cute">૮₍ ˶ᵔ ᵕ ᵔ˶ ₎ა</p>
+      <h2 id="city">---</h2>
+      <p id="temp">🌡 --°C</p>
+      <p id="desc">☁️ waiting...</p>
+    </div>
+  </div>
+
+  <!-- 🌿 FOOTER -->
+  <footer class="footer">
+    Made by <strong>Virak Bochhuttey</strong> & <strong>Ouk Chan Vathanak</strong>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

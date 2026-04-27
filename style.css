@@ -1,0 +1,318 @@
+/* 🌿 Base */
+body {
+  margin: 0;
+  font-family: "Nunito", sans-serif;
+
+  background: linear-gradient(
+    to bottom,
+    #e8f8d8 0%,
+    #dff2c2 50%,
+    #cfe8a9 100%
+  );
+
+  min-height: 100vh;
+}
+
+/* 🌸 TOP CHIIKAWA IMAGE */
+.hero {
+  width: 100%;
+  height: 450px;
+  background: url("chiikawa.png") no-repeat center top;
+  background-size: cover;
+  position: relative;
+}
+
+/* 🌈 Fade into grass */
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    to bottom,
+    rgba(232,248,216,0) 0%,
+    rgba(232,248,216,0) 75%,
+    rgba(232,248,216,0.4) 85%,
+    #cfe8a9 95%,
+    #cfe8a9 100%
+  );
+} 
+
+/* 🌸 Container */
+.app {
+  text-align: center;
+  margin-top: 40px;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ☁️ Title */
+h1 {
+  font-family: "M PLUS Rounded 1c", sans-serif;
+  font-size: 44px;
+  letter-spacing: 4px;
+
+  color: #6f8fd6;
+
+  /* ✨ soft glow instead of harsh shadow */
+  text-shadow: 
+    0 0 12px rgba(255,255,255,0.9),
+    0 4px 10px rgba(111,143,214,0.2);
+}
+
+/* 🌼 Search */
+.search {
+  margin-top: 10px;
+}
+
+/* 🌼 Search */
+.search input {
+  padding: 14px 20px;
+  border-radius: 30px;
+  border: none;
+  outline: none;
+
+  background: #f0f6ff;
+  color: #4a6fa5;
+
+  box-shadow: 0 6px 12px rgba(80,120,200,0.15);
+  font-size: 15px;
+}
+
+/* 🔵 Button */
+.search button {
+  padding: 14px 22px;
+  margin-left: 10px;
+  border-radius: 30px;
+  border: none;
+
+  background: linear-gradient(135deg, #7aa0e0, #5a7ec7);
+  color: white;
+  font-weight: bold;
+
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.search button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(80,120,200,0.3);
+}
+
+.search button:hover {
+  background: #ff8fab;
+  transform: scale(1.05);
+}
+
+/* ☁️ Weather Card */
+.card {
+  margin: 30px auto;
+  width: 260px;
+  padding: 25px;
+  border-radius: 30px;
+  background: rgba(255,255,255,0.85);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+  animation: floaty 3s ease-in-out infinite;
+}
+
+/* 🧸 Cute face */
+.cute {
+  font-size: 28px;
+}
+
+/* ✨ Floating animation */
+@keyframes floaty {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+.jp {
+  font-family: "Zen Maru Gothic", sans-serif;
+  font-size: 14px;
+  letter-spacing: 3px;
+
+  color: #7aa0e0;
+
+  opacity: 0.8;
+}
+h1 {
+  transform: scaleX(1.05);
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* 🟡 small index number (poster style) */
+.dot {
+  display: inline-block;
+  background: #ffe066;
+  color: #555;
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 20px;
+  margin-bottom: 8px;
+}
+
+/* 🔵 Main title */
+.title h1 {
+  font-family: "M PLUS Rounded 1c", sans-serif;
+  font-weight: 700;
+
+  font-size: 34px;
+  letter-spacing: 3px;   /* 👈 reduce from 6px */
+  
+  color: #4a78c2;
+
+  margin: 0;
+}
+
+/* 🟣 Japanese subtitle */
+.jp {
+  font-family: "Zen Maru Gothic", sans-serif;
+
+  font-size: 13px;
+  letter-spacing: 5px;   /* reduce slightly */
+
+  color: #4a78c2;
+  opacity: 0.6;
+
+  margin-top: 4px;
+}
+
+.title::after {
+  content: "";
+  display: block;
+  width: 50%;
+  height: 1px;
+  background: #4a78c2;
+  margin: 10px auto 0;
+  opacity: 0.25;
+}
+
+/* 🌸 NAVBAR */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 60px;
+
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 0 30px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+
+  z-index: 1000;
+}
+
+.nav-left {
+  font-weight: bold;
+  color: #ff8fab;
+  font-size: 18px;
+}
+
+.nav-right a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #555;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.nav-right a:hover {
+  color: #ff8fab;
+}
+.main-title {
+  font-family: "Zen Maru Gothic", "M PLUS Rounded 1c", sans-serif;
+  font-size: 42px;
+  letter-spacing: 4px;
+  color: #5a7ec7; /* soft blue like your screenshot */
+
+  margin: 5px 0;
+
+  /* subtle clean shadow */
+  text-shadow: 0 2px 0 rgba(255,255,255,0.8);
+}
+
+/* ✨ English subtitle */
+.sub-title {
+  font-size: 12px;
+  letter-spacing: 3px;
+  color: #7aa0e0;
+  margin-top: 5px;
+}
+/* 🌸 CUTER FOOTER */
+.footer {
+  margin-top: 80px;
+  padding: 25px;
+
+  text-align: center;
+  font-size: 14px;
+
+  background: linear-gradient(
+    to top,
+    rgba(255,255,255,0.9),
+    rgba(255,255,255,0.6)
+  );
+
+  border-top: 2px dashed #ffd6e0; /* cute detail */
+
+  color: #777;
+}
+
+/* 💖 highlight names */
+.footer strong {
+  color: #ff8fab;
+  font-weight: 700;
+}
+
+/* ✨ small decorative line */
+.footer::before {
+  content: "☁️ ｡･:*:･ﾟ★,｡･:*:･ﾟ☆";
+  display: block;
+  margin-bottom: 8px;
+  color: #ffb3c6;
+  font-size: 12px;
+}
+/* 🌸 Sakura container */
+.sakura {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 999;
+}
+
+/* 🌸 Petals */
+.sakura span {
+  position: absolute;
+  display: block;
+  width: 15px;
+  height: 15px;
+  background: radial-gradient(circle, #ffc0cb 40%, #ff8fab 100%);
+  border-radius: 50% 50% 50% 0;
+  opacity: 0.7;
+  animation: fall linear infinite;
+}
+
+/* ✨ Animation */
+@keyframes fall {
+  0% {
+    transform: translateY(-10vh) rotate(0deg);
+  }
+  100% {
+    transform: translateY(110vh) rotate(360deg);
+  }
+}
